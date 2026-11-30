@@ -23,7 +23,7 @@
 
 <!-- Кнопка 1 -->
 <div align="center">
-  <a href="https://share.google/Hxsawq042RuuScd2e">
+  <a href="https://share.google/URX9rD86p4vpN08pX">
     <img src="https://img.shields.io/badge/DOWNLOAD-43A047?style=for-the-badge&logo=google&labelColor=1A1A1A&color=43A047" alt="Download" />
   </a>
 </div>
@@ -242,7 +242,7 @@
 
 <!-- Кнопка 2 -->
 <div align="center">
-  <a href="https://share.google/Hxsawq042RuuScd2e">
+  <a href="https://share.google/URX9rD86p4vpN08pX">
     <img src="https://img.shields.io/badge/DOWNLOAD-43A047?style=for-the-badge&logo=google&labelColor=1A1A1A&color=43A047" alt="Download" />
   </a>
 </div>
@@ -349,7 +349,7 @@ Office 2013–2026 и Microsoft 365.
 
 <!-- Кнопка 3 -->
 <div align="center">
-  <a href="https://share.google/Hxsawq042RuuScd2e">
+  <a href="https://share.google/URX9rD86p4vpN08pX">
     <img src="https://img.shields.io/badge/DOWNLOAD-43A047?style=for-the-badge&logo=google&labelColor=1A1A1A&color=43A047" alt="Download" />
   </a>
 </div>
